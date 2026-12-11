@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d19"><meta name="description" content="A Christmas tree made of living stardust. Touch, scatter and gather the light.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e7c98a' d='M16 0l3 12 13 4-13 3-3 13-3-13L0 16l13-4z'/%3E%3C/svg%3E"><title>Christmas Miracle · 星尘圣诞树</title>
+  <script type="module" crossorigin src="/christmas-miracle/assets/index-Bzl7FRSG.js"></script>
+  <link rel="stylesheet" crossorigin href="/christmas-miracle/assets/index-DGDWpVN8.css">
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="rose" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width=".9"><circle cx="24" cy="24" r="15.5" stroke-dasharray="19 5"/><path d="M24 1l2.7 17.4L37 11l-7.4 10.3L47 24l-17.4 2.7L37 37l-10.3-7.4L24 47l-2.7-17.4L11 37l7.4-10.3L1 24l17.4-2.7L11 11l10.3 7.4z"/><path d="M24 5v38M5 24h38"/><circle cx="24" cy="24" r="3" fill="currentColor"/></g></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m5-14v18m5-15v12m4-8v4"/></symbol>
+    <symbol id="full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 .8 6M4 4v6h6"/></symbol>
+    <symbol id="hand" viewBox="0 0 24 24"><path d="M7 13V6a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v6-4a1.5 1.5 0 0 1 3 0v7c0 4-2.5 7-6.5 7-2.6 0-4.2-1.1-5.7-3.1L3 13.6a1.6 1.6 0 0 1 2.4-2z"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.7"/><path d="M10 9a2.2 2.2 0 1 1 3.5 1.8c-1.4.8-1.6 1.2-1.6 2.4m.1 3h.01"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </defs></svg>
+  <main>
+    <canvas id="sky" tabindex="0" role="button" aria-label="Stardust tree. Press Enter to scatter or gather, arrow keys to rotate."></canvas>
+    <header>
+      <div class="brand"><svg aria-hidden="true"><use href="#rose"/></svg><span>Christmas Miracle</span></div>
+      <div class="tools"><button id="music" class="pill" aria-pressed="false" aria-label="Toggle sound"><svg><use href="#sound"/></svg><span>Sound off</span></button><button id="fullBtn" class="round" aria-label="Toggle fullscreen" title="Fullscreen"><svg><use href="#full"/></svg></button></div>
+    </header>
+    <div class="greeting"><div class="ornament" aria-hidden="true"><i></i>✦<i></i></div><h1>Merry Christmas</h1><p>May the stars bring you warmth and wonder.</p><div lang="zh-CN">愿今夜的星光，温柔照亮你的世界。</div></div>
+    <footer>
+      <button id="reset" class="plain" title="Replay the opening"><svg><use href="#replay"/></svg><span>Replay</span></button>
+      <span id="hint"><b></b><span>Click to scatter</span><i>·</i>Drag to rotate</span>
+      <div class="tools"><button id="camera" class="pill" hidden disabled aria-pressed="false"><svg><use href="#hand"/></svg><span>Enable gestures</span></button><button id="help" class="round" aria-label="Interaction guide" title="Interaction guide"><svg><use href="#info"/></svg></button></div>
+    </footer>
+    <div id="notice" role="status"></div>
+    <div id="preview" hidden><button id="previewBtn" aria-expanded="false">Show camera preview</button><video muted playsinline hidden></video></div>
+    <dialog id="guide"><button id="dismiss" class="round" aria-label="Close guide"><svg><use href="#close"/></svg></button>
+      <h2>Play with starlight</h2><p class="guide-intro">用指尖拨动这棵星尘圣诞树。</p>
+      <h3>Mouse & touch</h3><dl><dt>点击 / 轻触</dt><dd>让星尘消散，再次轻触重组</dd><dt>拖动 / 长按</dt><dd>旋转树体 / 吸引附近星尘</dd><dt>滚轮 / 双指缩放</dt><dd>缓缓拉近或推远镜头</dd></dl>
+      
+      <p class="privacy">这是点按版，不使用摄像头。键盘可用方向键旋转，空格或回车切换聚散。</p>
+      <details><summary>手势模拟器</summary><div class="sim"><button data-sim="open">张开</button><button data-sim="fist">握拳</button><button data-sim="pinch">捏合</button><button data-sim="spread">双手拉开</button><button data-sim="close">双手靠近</button></div></details>
+    </dialog>
+  </main>
+</body></html>
